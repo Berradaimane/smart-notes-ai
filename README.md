@@ -159,5 +159,5 @@ The generated content should be reviewed and verified by the user.
 ## Author
 
 Imane Berrada  
-AI Engineering Student — ENIAD Berkane  
+AI Engineering Student  
 GitHub: https://github.com/Berradaimane
