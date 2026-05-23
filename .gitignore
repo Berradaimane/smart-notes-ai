@@ -1,0 +1,42 @@
+# ── Python ────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+*.egg
+
+# ── Virtual environments ──────────────────────────────────────
+venv/
+env/
+.venv/
+
+# ── Environment variables (NEVER commit your API key!) ────────
+.env
+.env.local
+.env.*.local
+
+# ── Jupyter ───────────────────────────────────────────────────
+.ipynb_checkpoints/
+
+# ── Uploaded files (user data — not part of the project) ──────
+data/uploaded_files/*
+!data/uploaded_files/.gitkeep
+
+# ── Generated outputs ─────────────────────────────────────────
+outputs/revision_sheets/*
+!outputs/revision_sheets/.gitkeep
+
+# ── Streamlit cache ───────────────────────────────────────────
+.streamlit/
+
+# ── OS files ──────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ── IDE ───────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
